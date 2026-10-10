@@ -30,6 +30,14 @@ function pkmn.getAnimations(targetSprites)
       "ramanimator/data/jengolus-gen1rb-front",
       "ramanimator/data/jengolus-gen1crystal-back",
       "ramanimator/data/jengolus-gen1-trainers",
+    }
+  elseif targetSprites == "gen1y" then
+    animModuleNames = {
+      "ramanimator/data/pkmn-gen1crystal-anims-back", 
+      "ramanimator/data/pkmn-gen2crystal-anims-front",
+      "ramanimator/data/jengolus-gen1rb-front",
+      "ramanimator/data/jengolus-gen1crystal-back",
+      "ramanimator/data/jengolus-gen1-trainers",
       "ramanimator/data/jengolus-gen1y-extras",
     }
   elseif targetSprites == "gen1fullcolor" then

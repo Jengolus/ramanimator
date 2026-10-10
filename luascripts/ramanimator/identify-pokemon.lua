@@ -29,6 +29,7 @@ local function identifySprites(generation, version, language)
             romSprites = "gen1rb"
         elseif version == "POKEMON YELL" then
             romSprites = "gen1y"
+            targetSprites = "gen1y"
         else
             console:error("Found a generation 1 game, but couldn't identify which sprites it contains: " .. version)
         end
