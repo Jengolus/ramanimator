@@ -84,10 +84,13 @@ function Hook:new(name, slot, playerClass, trigger, palettes, extras)
     -- Twins may use different triggers, but currently always accept the
     -- normal trigger, too.
     obj.twinTriggers = extras.twinTriggers
+  else
+    obj.extras = {}
   end
 
-  if not obj.triggerMask and slot.extras and slot.extras.requireTriggermask then
+  if not obj.triggerMask and slot.extras and slot.extras.requireTriggerMask then
     obj.triggerMask = slot:createTriggerMask(obj)
+    obj.extras.triggerMask = obj.triggerMask
   end
 
   return obj

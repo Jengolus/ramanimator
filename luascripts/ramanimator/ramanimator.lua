@@ -803,7 +803,7 @@ function ramanimator.getHook(args)
   if extras ~= nil then
     for name, val in pairs(hook.extras) do
       if name == "triggerMask" then
-        -- Pass
+        extras[name] = base64.encode(val)
       elseif name == "twinTriggers" then
         local newList = {}
         for _, trigger in ipairs(val) do
