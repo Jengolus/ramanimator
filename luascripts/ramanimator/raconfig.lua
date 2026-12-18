@@ -5,7 +5,7 @@ To be considered immutable at runtime.
 
 local raconfig = {}
 
-raconfig.version = "1.0.6"
+raconfig.version = "1.0.7"
 raconfig.logLevel = 0
 raconfig.paletteWarningEmitted = false
 raconfig.featureGbPalettes = emu and emu.writePalette and emu.readPalette
